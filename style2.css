@@ -1,0 +1,96 @@
+.botao {
+      background-color: #c7b134;     
+      color: black;                  
+      padding: 6px 12px;            
+      border-radius: 8px;            
+      font-size: 16px;               
+      cursor: pointer;              
+      box-shadow: 2px 2px 2px rgba(0,0,0,0.2);
+      transition: 0.3s;
+      text-shadow: 1px 1px 1px  rgba(0,0,0,0.5);
+      top:90%;
+
+    }
+
+    .botao:hover {
+      background-color:  #8B7302;    
+      transform: scale(1.05);        
+    }
+
+    .botao:active {
+      transform: scale(0.95);        
+    }
+
+  *{
+    margin: 0;
+    padding: 0;
+  }
+body{
+color: white;
+font-family: 'Times New Roman', serif;
+font-size: 1em;
+margin-left: 36%;
+margin-top: 2%;
+justify-content: center;
+}
+
+
+  #titulo{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #c7b134;;
+    margin-left: 10%;
+  }
+
+ 
+
+  fieldset{
+    border:0;
+  }
+
+  input, select, textarea, button{
+    border-radius: 5px;
+  }
+
+  .campo{
+    margin-bottom: 1em;
+  }
+
+  .campo label{
+    margin-bottom: 0.2em;
+    color:#59429d
+    display: block;
+  }
+
+  fieldset.grupo .campo{
+    float: left;
+    margin-right: 1em;
+  }
+
+  .campo input[type="text"], .campo input [type="email"], .campo select, .campo textarea {
+    padding: 0.2em;
+    border: 1px solid #59429d;
+    box-shadow: 2px 2px 2px rgba(0,0,0,0.2);
+    display: block;
+  }
+
+  .campo select option{
+    padding-right: 1em;
+  }
+
+  .campo input:focus, .campo select:focus, . campo textarea:focus {
+    background-color: purple;
+  }
+#check{
+  display: inline-block;
+}
+
+.golden-text {
+    color:  #c7b134;
+    
+    text-shadow: 
+     
+        1px 1px 3px var(--gold-shadow),     
+        -1px -1px 3px var(--gold-shadow);   
+}
+
+

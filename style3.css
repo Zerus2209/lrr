@@ -1,0 +1,76 @@
+
+.botao {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #808080;
+    transform: scale(1.05);
+}
+
+.botao:active {
+    transform: scale(0.95);
+}
+
+.botaou {
+    background-color: #708090;
+    color: #000000;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botaou:hover {
+    background-color: #808080;
+    transform: scale(1.05);
+}
+
+.botaou:active {
+    transform: scale(0.95);
+}
+
+
+.linha-tela {
+    height: 175vh; 
+    width: 2px;
+    background: black;
+    margin-left: 40px; 
+    margin-right: 20px; 
+}
+
+
+.caixa {
+    display: flex;
+    align-items: flex-start;
+}
+
+
+.botoes {
+    margin-right: 20px;
+}
+
+
+.imagens {
+    display: grid;
+    grid-template-columns: repeat(3, 250px); 
+    gap: 15px; 
+}
+
+
+.imagens img {
+    width: 250px;
+    height: auto;
+    transition: transform 0.3s;
+}
+
+.imagens img:hover {
+    transform: scale(1.1);
+}

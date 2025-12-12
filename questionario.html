@@ -1,0 +1,122 @@
+<html>
+<head>
+    <meta charset="utf-8">
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body background="fundo3.png">
+    <main class="text-and-button-container">
+                <h1 class="golden-text">Cadastro LRR</h1>
+             </main>
+
+    <form>
+      <fieldset class="grupo">
+          <div class="campo">
+            <label for="Nome"><strong>Nome</strong></label>
+            <input type="text" name="nome" id="nome" placeholder="Nome" required>
+          </div>
+
+          <div class="campo">
+             <label for="sobrenome"><strong>sobrenome</strong></label>
+            <input type="text" name="sobrenome" id="sobrenome" placeholder="Sobrenome" required> 
+          </div>
+      </fieldset>
+
+      <div class="campo">
+        <label for="Email"><strong>Email</strong></label>
+            <input type="email" name="email" id="email" placeholder="email@gmail.com" required>
+      </div>
+
+      <div class="campo">
+        <label for="idade"><strong>Idade</strong></label>
+            <input type="date" name="idade" id="idade" min="1900" max="2025" required>
+      </div>
+
+      <div class="campo">
+        <label for="Genero"><strong>Genero</strong></label>
+        <label>
+          <input type="radio" name="genero" value="masculino">Masculino
+        </label>
+        <label>
+          <input type="radio" name="genero" value="feminino">Feminino
+        </label>
+        <label>
+          <input type="radio" name="genero" value="prefiro não dizer">Prefiro não dizer
+        </label>
+      </div>
+
+      <div class="campo">
+        <label><strong>Preferencia de tamanho de roupa</strong></label>
+        <select id="Curso">
+          <option selected disabled value="">escolha</option>
+          <option>PP</option>
+          <option>P</option>
+          <option>M</option>
+          <option>G</option>
+          <option>GG</option>
+
+        </select>
+        </div>
+
+        <div class="campo">
+             <label><strong>Cidade/Estado</strong></label>
+            <input type="text" name="cidade" id="cidade" placeholder="Póa/Sp"> 
+          </div>
+        
+           <div class="campo">
+             <label><strong>Usuario/nickname</strong></label>
+            <input type="text" name="usuario" id="usuario" placeholder="mazits123"> 
+          </div>
+
+          <div class="campo">
+             <label><strong>Telefone</strong></label>
+            <input type="number" name="telefone" id="telefone" placeholder="(xx) xxxxx-xxxx"> 
+          </div>
+
+          <div class="campo">
+        <label><strong>ja comprou roupas online antes?</strong></label>
+        <label>
+          <input type="radio" name="pergunta" value="sim">Sim
+        </label>
+        <label>
+          <input type="radio" name="pergunta" value="nao">Não
+        </label>
+        <Br><br>
+        <div class="campo">
+        <label><strong>você se considera estiloso ?</strong></label>
+        <label>
+          <input type="radio" name="conhecimento" value="iniciante">Um pouco
+        </label>
+        <label>
+          <input type="radio" name="conhecimento" value="intermediario">Intermediario
+        </label>
+         <label>
+          <input type="radio" name="conhecimento" value="avançado">Muito
+        </label>
+        <br><br>
+          <fieldset class="grupo">
+          <div id="check">
+            <label><strong>Como você ficou sabendo da LRR:</strong></label><br><br>
+            <input type="checkbox" id="amigos" name="amigos" value="amigos">
+            <label for="amigos">Amigos</label>
+            <input type="checkbox" id="atividade" name="atividade" value="atividade">
+            <label for="atividade">Atividade</label>
+            <input type="checkbox" id="outros" name="outros" value="outros">
+            <label for="outros">Outros</label>
+
+          </div>
+        </fieldset>
+        
+        <div class="campo">
+          <br>
+           <label for="pecas"><strong> Estilo/Peças favoritas:</strong></label>
+           <input type="text" name="nome" id="nome"   placeholder="Ex: Overside,Baggy,Bonés">
+         
+        </div>
+
+        <button class="botao" type="submit">enviar</button>
+    </form>
+    <br><br>
+    <a href="catalogo.html" target="_blank" button class="botao">Voltar ao Catalogo</a>
+</body>
+</html>
